@@ -26,13 +26,13 @@
     "@vitejs/plugin-react": "^4.2.1",
     "autoprefixer": "^10.4.16",
     "concurrently": "^8.2.2",
-    "electron": "^35.7.5",
+    "electron": "^42.11.9",
     "electron-builder": "^26.6.0",
     "eslint": "^8.55.0",
-    "postcss": "^8.4.32",
+    "postcss": "^8.5.23",
     "tailwindcss": "^3.4.0",
     "typescript": "^5.3.3",
-    "vite": "^7.3.1"
+    "vite": "^7.3.7"
   },
   "dependencies": {
     "cheerio": "^1.0.0-rc.12",
@@ -55,11 +55,15 @@
       "target": [
         {
           "target": "nsis",
-          "arch": ["x64"]
+          "arch": [
+            "x64"
+          ]
         },
         {
           "target": "portable",
-          "arch": ["x64"]
+          "arch": [
+            "x64"
+          ]
         }
       ],
       "publisherName": "TeleSTOP",
@@ -68,7 +72,9 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "installerLanguages": ["en_US"],
+      "installerLanguages": [
+        "en_US"
+      ],
       "language": "1033",
       "perMachine": false,
       "allowElevation": true,
@@ -82,5 +88,8 @@
     "portable": {
       "artifactName": "${productName}-${version}-Portable.${ext}"
     }
+  },
+  "overrides": {
+    "tar": "^8.0.0"
   }
 }
