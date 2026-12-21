@@ -33,6 +33,8 @@
 - 🧹 Clear cookies or use private mode if the site loops or blocks.
 - 🔁 Set a reminder to re-check in 7–14 days (some sites republish).
 - 📸 Screenshot confirmations for your records.
+## 🗃️ Registry-Wide Request Option
+[f*ck Data Brokers](https://databrokers.dev/) is a free, MIT-licensed local Python tool that prepares requests from public state data-broker registry records. It complements the profile-by-profile steps below: it does not search for your listings or prove that a broker deleted them. Review every recipient and field before sending, because an opt-out request can disclose personal information the broker did not already have.
 ## 🧾 Email Template (when a site needs contact-form/email)
 ```text
 Subject: Request for Removal of Personal Information
